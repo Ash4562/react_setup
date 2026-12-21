@@ -1,40 +1,25 @@
-// import Child from "./components/Child";
-// import Child from "./components/Child"
+import React from 'react'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Child from './components/Child'
+import Navbar from './components/Navbar'
+import About from './components/About'
+import Service from './components/Service'
+import Contactus from './components/Contactus'
 
-import Child from "./components/Child"
 
-const App = ()=>{
-let subject = ["react","nodeJs","tailwin"]
-let info = {
-  name : "ashish",
-  email :"Ashish@gmail.com"
-
+const App = () => {
+  return <>
+  <BrowserRouter>
+<Navbar/>
+  <Routes>
+    <Route path='/Child' element={<Child/>}/>
+    <Route path='/About' element={<About/>}/>
+    <Route path='/Service' element={<Service/>}/>
+    <Route path='/Contactus' element={<Contactus/>}/>
+    <Route path='*' element={<h1>Page not found</h1>}/>
+  </Routes>
+  </BrowserRouter>
+  </>
 }
-let data = [ "23" , "33" , info = {
-  name : "ashish",
-  email :"Ashish@gmail.com"
 
-}]
-// console.log("data",data[2].name);
-
-return<>
-{/* <div>
-  <h1>Hello</h1>
-  <h1>This is {subject[0]}</h1>
-  <h1>This is {subject[1]}</h1>
-  <h1>This is {subject[2]}</h1>
-  <h1>I M {info.name}</h1>
-  <h1>My email is {info.email}</h1>
-  <h1>data {data[2].name}</h1>
-
-</div> */}
-
-{/* props */}
-<div>
-  <h1>App</h1>
-
-  <Child info={info} subject={subject} />
-</div>
-</>
-}
 export default App
