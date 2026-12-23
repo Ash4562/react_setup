@@ -16,7 +16,7 @@ function ProductDetails() {
       price: 1999,
       category: "Electronics",
       description: "Enjoy high-quality sound with comfortable wireless headphones.",
-      image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700"
+      image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700"  
     },
     {
       id: 2,

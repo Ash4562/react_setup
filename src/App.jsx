@@ -8,7 +8,8 @@ import Contactus from './components/Contactus'
 import Home from './components/Home'
 
 import ProductDetails from './pages/ProductDetails'
-import Demo from './components/Demo'
+
+import DemoContact from './components/DemoContact'
 
 
 const App = () => {
@@ -26,6 +27,7 @@ const App = () => {
   
     <Route path='/Service' element={<Service/>}/>
     <Route path='/Contactus' element={<Contactus/>}/>
+    <Route path='/DemoContact' element={<DemoContact/>}/>
     <Route path='*' element={<h1>Page not found</h1>}/>
   </Routes>
   </BrowserRouter>
